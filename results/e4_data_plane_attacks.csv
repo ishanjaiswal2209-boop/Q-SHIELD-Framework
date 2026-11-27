@@ -1,0 +1,7 @@
+domain,protection,frames_sniffed,readable_by_sniffer,replays_attempted,replays_accepted,modifications_attempted,modifications_accepted
+traffic,AES-256-GCM,40,0,10,0,10,0
+energy,AES-256-GCM,40,0,10,0,10,0
+emergency,AES-256-GCM,40,0,10,0,10,0
+traffic,none (control),40,40,10,10,10,10
+energy,none (control),40,40,10,10,10,10
+emergency,none (control),40,40,10,10,10,10

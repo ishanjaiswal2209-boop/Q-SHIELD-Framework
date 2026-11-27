@@ -1,0 +1,4 @@
+mode,messages_attempted,delivered,delivery_rate,key_failures
+classical,900,900,1.0,0
+qkd,900,740,0.8222222222222222,160
+hybrid,900,900,1.0,0

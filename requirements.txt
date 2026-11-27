@@ -1,0 +1,15 @@
+# Required (versions this prototype was built and tested with)
+cryptography>=50.0.1   # must include ML-KEM (mlkem module) and AES-GCM / X25519 / HKDF
+numpy>=2.0
+pandas>=2.0
+matplotlib>=3.8
+tabulate>=0.9          # pandas .to_markdown() in experiments.py
+flask>=3.0             # dashboard
+
+# Required only when selecting the circuit-based BB84 backend.
+qiskit>=2.6,<3.0
+qiskit-aer>=0.18,<0.19
+
+# Required for the real Mosquitto transport selected in the dashboard
+paho-mqtt>=2.0,<3.0
+# pytest               # tests are plain unittest and also run under pytest
